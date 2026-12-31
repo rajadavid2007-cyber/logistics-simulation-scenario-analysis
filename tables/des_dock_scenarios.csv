@@ -1,0 +1,6 @@
+scenario,label,n_docks,appt_slot,priority_pharma,surge_mult,mean_trucks_day,mean_wait_min,p95_wait_min,max_wait_min,pharma_mean_wait_min,pharma_breach_pct,detention_pct,max_queue_trucks,util_pct,fixed_plus_tech_inr,detention_cost_inr,pharma_pen_inr,total_cost_inr_day,ci95_lo_inr,ci95_hi_inr
+D0_Baseline_3Docks,"3 Docks, FIFO, Unslotted (Baseline)",3,0,0,1.0,45.6,16.45,57.58,73.12,16.96,22.0,8.53,4.52,54.5,24000.0,2269.0,4540.0,30809.0,30019.0,31600.0
+D1_4Docks_AddBay,"4 Docks, FIFO, Unslotted (+1 Bay)",4,0,0,1.0,45.6,4.25,21.76,33.63,4.47,5.55,0.58,2.79,41.0,32000.0,67.0,1110.0,33177.0,32960.0,33394.0
+D2_3Docks_Priority_Appt,"3 Docks, Appt. Slotting + Pharma Priority",3,1,1,1.0,45.6,2.83,16.97,30.32,2.01,0.73,0.32,2.22,45.6,28500.0,32.0,165.0,28697.0,28636.0,28757.0
+D3_Festive_3Docks_Unprep,"3 Docks, Diwali +40% Surge (Unprepared)",3,0,0,1.4,63.9,83.35,180.8,201.45,82.2,64.54,50.63,11.24,77.2,24000.0,55615.0,18090.0,97705.0,91805.0,103604.0
+D4_Festive_4Docks_FlexAppt,4 Docks + Flex Temp + Appt. (Diwali +40%),4,1,1,1.4,63.9,1.56,10.18,23.55,1.0,0.05,0.02,2.26,45.9,41000.0,3.0,15.0,41018.0,41000.0,41035.0

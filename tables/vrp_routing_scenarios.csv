@@ -1,0 +1,6 @@
+scenario,label,mean_vehicles,ev_fleet_pct,mean_km_day,mean_cost_inr_day,ci95_lo_inr,ci95_hi_inr,p95_cost_inr_day,mean_co2_kg_day,ontime_all_pct,pharma_sla_pct,ann_cost_lakh,ann_co2_tonnes
+R0_Diesel_Manual_Base,"Diesel Fleet, Manual Sequential (H2 Normal)",4.17,0.0,298.8,20895.0,20568.0,21222.0,27788.0,73.21,64.25,43.85,76.27,26.72
+R1_Diesel_2Opt_Pooled,"Diesel Fleet, NN + 2-Opt + Pharma-First (H2)",3.99,0.0,217.76,16109.0,15811.0,16407.0,23221.0,53.35,75.78,64.5,58.8,19.47
+R2_MixedEV_2Opt_Green,Mixed EV (~79% EV) + ColdChain (H2),4.84,79.2,240.05,14998.0,14749.0,15246.0,20639.0,23.22,80.72,68.75,54.74,8.47
+R3_NE_Monsoon_DieselStatic,NE Monsoon: Diesel Manual Unadjusted (p=43.5%),4.17,0.0,310.73,22421.0,22055.0,22788.0,27938.0,76.13,57.59,39.3,81.84,27.79
+R4_NE_Monsoon_EV_Dyn,NE Monsoon: Mixed EV + Dynamic Reroute (p=43.5%),4.84,79.2,235.51,14504.0,14307.0,14702.0,19421.0,22.78,82.56,71.3,52.94,8.31

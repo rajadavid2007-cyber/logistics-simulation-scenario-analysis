@@ -1,0 +1,8 @@
+driver,base_lakh,low_lakh,high_lakh,delta_low,delta_high,swing_lakh
+Demand Error SD (±20%),314.94,313.93,316.19,-1.02,1.24,2.26
+South Plant Outage (70%–30% Cap),314.94,313.9,320.76,-1.04,5.82,6.86
+Holding Cost co (±25%),314.94,301.29,328.6,-13.66,13.66,27.31
+Stockout Penalty cu (±25%),314.94,299.0,330.89,-15.94,15.94,31.89
+Heavy-Rain LT Mult (1.15×–1.55×),314.94,290.01,348.23,-24.93,33.29,58.22
+Diwali Demand Surge (1.10×–1.50×),314.94,290.76,349.39,-24.19,34.44,58.63
+Diesel / Freight Rate (±20%),314.94,283.83,346.06,-31.11,31.11,62.23

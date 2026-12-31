@@ -1,0 +1,5 @@
+,rainfall_mm,port_congestion_idx,lead_time_days,fuel_price_inr
+rainfall_mm,1.0,0.1987,0.6401,-0.0395
+port_congestion_idx,0.1987,1.0,0.5588,-0.2137
+lead_time_days,0.6401,0.5588,1.0,-0.1195
+fuel_price_inr,-0.0395,-0.2137,-0.1195,1.0

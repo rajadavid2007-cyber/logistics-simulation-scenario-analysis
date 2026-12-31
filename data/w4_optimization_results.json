@@ -1,0 +1,691 @@
+{
+  "runtime_sec": 7.7,
+  "model_dims": {
+    "n_vars": 278,
+    "n_cons": 66,
+    "n_binary": 12
+  },
+  "scenarios": {
+    "S0_Legacy_StatusQuo": {
+      "scenario": "S0_Legacy_StatusQuo",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 797.04,
+      "ann_cost_crore": 96.97,
+      "mfg_lakh": 693.77,
+      "logistics_only_lakh": 103.27,
+      "primary_fr_lakh": 9.15,
+      "lm_fr_lakh": 1.06,
+      "dc_handle_lakh": 16.06,
+      "dc_fixed_lakh": 77.0,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 0.0,
+      "co2_tonnes": 17.9,
+      "avg_transit_days": 1.88,
+      "transit_by_prod": {
+        "FMCG_Express": 1.54,
+        "Apparel_Retail": 1.26,
+        "Electronics": 3.1,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 118596.0,
+      "served_u": 118596.0,
+      "shortfall_u": 0.0,
+      "fill_rate_pct": 100.0,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Mumbai_West_DC",
+        "Bengaluru_DC",
+        "Chennai_South_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 4,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 100.0,
+        "Rail_Intermodal": 0.0,
+        "Air_Express": 0.0
+      },
+      "plant_util": {
+        "Pune_Plant": 74.2,
+        "Baddi_Plant": 16.0,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 55.6
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 86.9,
+        "Mumbai_West_DC": 84.9,
+        "Bengaluru_DC": 84.2,
+        "Chennai_South_DC": 75.8,
+        "Nagpur_Central_DC": 0.0,
+        "Hyderabad_DC": 0.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 1,
+        "Bengaluru_DC": 1,
+        "Chennai_South_DC": 1,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S1_CostOptimal_MILP": {
+      "scenario": "S1_CostOptimal_MILP",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 783.78,
+      "ann_cost_crore": 95.36,
+      "mfg_lakh": 693.69,
+      "logistics_only_lakh": 90.1,
+      "primary_fr_lakh": 8.39,
+      "lm_fr_lakh": 10.69,
+      "dc_handle_lakh": 15.52,
+      "dc_fixed_lakh": 55.5,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 0.0,
+      "co2_tonnes": 30.86,
+      "avg_transit_days": 3.62,
+      "transit_by_prod": {
+        "FMCG_Express": 2.82,
+        "Apparel_Retail": 5.0,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 118596.0,
+      "served_u": 118596.0,
+      "shortfall_u": 0.0,
+      "fill_rate_pct": 100.0,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Mumbai_West_DC",
+        "Hyderabad_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 3,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 69.08,
+        "Rail_Intermodal": 30.88,
+        "Air_Express": 0.04
+      },
+      "plant_util": {
+        "Pune_Plant": 95.6,
+        "Baddi_Plant": 10.9,
+        "Sriperumbudur_Plant": 87.1,
+        "Noida_Plant": 44.8
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 94.8,
+        "Mumbai_West_DC": 100.0,
+        "Bengaluru_DC": 0.0,
+        "Chennai_South_DC": 0.0,
+        "Nagpur_Central_DC": 0.0,
+        "Hyderabad_DC": 100.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 1,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 1
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S2a_OctPeak_FrozenS1": {
+      "scenario": "S2a_OctPeak_FrozenS1",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 1249.44,
+      "ann_cost_crore": 152.01,
+      "mfg_lakh": 1041.06,
+      "logistics_only_lakh": 208.38,
+      "primary_fr_lakh": 8.57,
+      "lm_fr_lakh": 6.41,
+      "dc_handle_lakh": 15.96,
+      "dc_fixed_lakh": 55.5,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 121.94,
+      "co2_tonnes": 23.54,
+      "avg_transit_days": 3.52,
+      "transit_by_prod": {
+        "FMCG_Express": 1.16,
+        "Apparel_Retail": 4.46,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 155953.0,
+      "served_u": 122081.0,
+      "shortfall_u": 33872.0,
+      "fill_rate_pct": 78.28,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Mumbai_West_DC",
+        "Hyderabad_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 3,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 65.91,
+        "Rail_Intermodal": 33.78,
+        "Air_Express": 0.31
+      },
+      "plant_util": {
+        "Pune_Plant": 93.9,
+        "Baddi_Plant": 11.4,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 37.7
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 100.0,
+        "Mumbai_West_DC": 100.0,
+        "Bengaluru_DC": 0.0,
+        "Chennai_South_DC": 0.0,
+        "Nagpur_Central_DC": 0.0,
+        "Hyderabad_DC": 100.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 1,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 1
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S2b_OctPeak_ReOpt": {
+      "scenario": "S2b_OctPeak_ReOpt",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 1185.26,
+      "ann_cost_crore": 144.21,
+      "mfg_lakh": 1075.24,
+      "logistics_only_lakh": 110.02,
+      "primary_fr_lakh": 15.04,
+      "lm_fr_lakh": 17.72,
+      "dc_handle_lakh": 17.26,
+      "dc_fixed_lakh": 60.0,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 0.0,
+      "co2_tonnes": 49.92,
+      "avg_transit_days": 4.25,
+      "transit_by_prod": {
+        "FMCG_Express": 4.15,
+        "Apparel_Retail": 5.0,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 155953.0,
+      "served_u": 155953.0,
+      "shortfall_u": 0.0,
+      "fill_rate_pct": 100.0,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Chennai_South_DC",
+        "Nagpur_Central_DC",
+        "Hyderabad_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 4,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 37.02,
+        "Rail_Intermodal": 55.16,
+        "Air_Express": 7.83
+      },
+      "plant_util": {
+        "Pune_Plant": 100.0,
+        "Baddi_Plant": 28.2,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 100.0
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 100.0,
+        "Mumbai_West_DC": 0.0,
+        "Bengaluru_DC": 0.0,
+        "Chennai_South_DC": 100.0,
+        "Nagpur_Central_DC": 85.1,
+        "Hyderabad_DC": 100.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 1,
+        "Nagpur_Central_DC": 1,
+        "Hyderabad_DC": 1
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S2c_Diwali17d_Stress": {
+      "scenario": "S2c_Diwali17d_Stress",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 1577.13,
+      "ann_cost_crore": 191.88,
+      "mfg_lakh": 1426.34,
+      "logistics_only_lakh": 150.79,
+      "primary_fr_lakh": 19.8,
+      "lm_fr_lakh": 22.8,
+      "dc_handle_lakh": 20.05,
+      "dc_fixed_lakh": 62.0,
+      "dc_exp_lakh": 4.2,
+      "shortfall_cost_lakh": 21.93,
+      "co2_tonnes": 64.56,
+      "avg_transit_days": 4.75,
+      "transit_by_prod": {
+        "FMCG_Express": 5.5,
+        "Apparel_Retail": 5.0,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 192311.0,
+      "served_u": 186218.0,
+      "shortfall_u": 6093.0,
+      "fill_rate_pct": 96.83,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Bengaluru_DC",
+        "Nagpur_Central_DC",
+        "Hyderabad_DC"
+      ],
+      "expanded_dcs": [
+        "Nagpur_Central_DC"
+      ],
+      "n_open": 4,
+      "n_exp": 1,
+      "mode_pct": {
+        "Road_FTL": 45.16,
+        "Rail_Intermodal": 49.14,
+        "Air_Express": 5.7
+      },
+      "plant_util": {
+        "Pune_Plant": 100.0,
+        "Baddi_Plant": 100.0,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 100.0
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 100.0,
+        "Mumbai_West_DC": 0.0,
+        "Bengaluru_DC": 100.0,
+        "Chennai_South_DC": 0.0,
+        "Nagpur_Central_DC": 97.4,
+        "Hyderabad_DC": 100.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 1,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 1,
+        "Hyderabad_DC": 1
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 1,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S5a_Mumbai_Flood_Outage": {
+      "scenario": "S5a_Mumbai_Flood_Outage",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 784.08,
+      "ann_cost_crore": 95.4,
+      "mfg_lakh": 694.02,
+      "logistics_only_lakh": 90.06,
+      "primary_fr_lakh": 15.1,
+      "lm_fr_lakh": 14.73,
+      "dc_handle_lakh": 13.72,
+      "dc_fixed_lakh": 46.5,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 0.0,
+      "co2_tonnes": 47.15,
+      "avg_transit_days": 3.95,
+      "transit_by_prod": {
+        "FMCG_Express": 3.66,
+        "Apparel_Retail": 5.0,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 118596.0,
+      "served_u": 118596.0,
+      "shortfall_u": 0.0,
+      "fill_rate_pct": 100.0,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Chennai_South_DC",
+        "Nagpur_Central_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 3,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 49.33,
+        "Rail_Intermodal": 40.69,
+        "Air_Express": 9.98
+      },
+      "plant_util": {
+        "Pune_Plant": 74.2,
+        "Baddi_Plant": 15.9,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 55.7
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 92.4,
+        "Mumbai_West_DC": 0.0,
+        "Bengaluru_DC": 0.0,
+        "Chennai_South_DC": 100.0,
+        "Nagpur_Central_DC": 100.0,
+        "Hyderabad_DC": 0.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 1,
+        "Nagpur_Central_DC": 1,
+        "Hyderabad_DC": 0
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    },
+    "S5c_Sriperumbudur_50pct_Outage": {
+      "scenario": "S5c_Sriperumbudur_50pct_Outage",
+      "success": true,
+      "solver": "highs",
+      "total_cost_lakh": 785.03,
+      "ann_cost_crore": 95.51,
+      "mfg_lakh": 697.42,
+      "logistics_only_lakh": 87.62,
+      "primary_fr_lakh": 6.36,
+      "lm_fr_lakh": 10.2,
+      "dc_handle_lakh": 15.56,
+      "dc_fixed_lakh": 55.5,
+      "dc_exp_lakh": 0.0,
+      "shortfall_cost_lakh": 0.0,
+      "co2_tonnes": 25.74,
+      "avg_transit_days": 3.17,
+      "transit_by_prod": {
+        "FMCG_Express": 3.12,
+        "Apparel_Retail": 2.89,
+        "Electronics": 4.5,
+        "Pharma_ColdChain": 2.5
+      },
+      "total_demand_u": 118596.0,
+      "served_u": 118596.0,
+      "shortfall_u": 0.0,
+      "fill_rate_pct": 100.0,
+      "open_dcs": [
+        "Delhi_NCR_DC",
+        "Mumbai_West_DC",
+        "Hyderabad_DC"
+      ],
+      "expanded_dcs": [],
+      "n_open": 3,
+      "n_exp": 0,
+      "mode_pct": {
+        "Road_FTL": 72.25,
+        "Rail_Intermodal": 27.71,
+        "Air_Express": 0.04
+      },
+      "plant_util": {
+        "Pune_Plant": 100.0,
+        "Baddi_Plant": 10.9,
+        "Sriperumbudur_Plant": 100.0,
+        "Noida_Plant": 79.1
+      },
+      "dc_util": {
+        "Delhi_NCR_DC": 94.8,
+        "Mumbai_West_DC": 100.0,
+        "Bengaluru_DC": 0.0,
+        "Chennai_South_DC": 0.0,
+        "Nagpur_Central_DC": 0.0,
+        "Hyderabad_DC": 100.0
+      },
+      "y_sol": {
+        "Delhi_NCR_DC": 1,
+        "Mumbai_West_DC": 1,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 1
+      },
+      "z_sol": {
+        "Delhi_NCR_DC": 0,
+        "Mumbai_West_DC": 0,
+        "Bengaluru_DC": 0,
+        "Chennai_South_DC": 0,
+        "Nagpur_Central_DC": 0,
+        "Hyderabad_DC": 0
+      }
+    }
+  },
+  "s4_pt5_knee": {
+    "scenario": "Pareto_5",
+    "success": true,
+    "solver": "highs",
+    "total_cost_lakh": 785.09,
+    "ann_cost_crore": 95.52,
+    "mfg_lakh": 693.84,
+    "logistics_only_lakh": 91.25,
+    "primary_fr_lakh": 5.9,
+    "lm_fr_lakh": 4.48,
+    "dc_handle_lakh": 16.17,
+    "dc_fixed_lakh": 58.5,
+    "dc_exp_lakh": 6.2,
+    "shortfall_cost_lakh": 0.0,
+    "co2_tonnes": 14.7,
+    "avg_transit_days": 2.79,
+    "transit_by_prod": {
+      "FMCG_Express": 2.12,
+      "Apparel_Retail": 2.93,
+      "Electronics": 4.5,
+      "Pharma_ColdChain": 2.5
+    },
+    "total_demand_u": 118596.0,
+    "served_u": 118596.0,
+    "shortfall_u": 0.0,
+    "fill_rate_pct": 100.0,
+    "open_dcs": [
+      "Delhi_NCR_DC",
+      "Mumbai_West_DC",
+      "Chennai_South_DC"
+    ],
+    "expanded_dcs": [
+      "Chennai_South_DC"
+    ],
+    "n_open": 3,
+    "n_exp": 1,
+    "mode_pct": {
+      "Road_FTL": 75.32,
+      "Rail_Intermodal": 24.68,
+      "Air_Express": 0.0
+    },
+    "plant_util": {
+      "Pune_Plant": 91.5,
+      "Baddi_Plant": 11.7,
+      "Sriperumbudur_Plant": 100.0,
+      "Noida_Plant": 35.6
+    },
+    "dc_util": {
+      "Delhi_NCR_DC": 87.6,
+      "Mumbai_West_DC": 100.0,
+      "Bengaluru_DC": 0.0,
+      "Chennai_South_DC": 100.0,
+      "Nagpur_Central_DC": 0.0,
+      "Hyderabad_DC": 0.0
+    },
+    "y_sol": {
+      "Delhi_NCR_DC": 1,
+      "Mumbai_West_DC": 1,
+      "Bengaluru_DC": 0,
+      "Chennai_South_DC": 1,
+      "Nagpur_Central_DC": 0,
+      "Hyderabad_DC": 0
+    },
+    "z_sol": {
+      "Delhi_NCR_DC": 0,
+      "Mumbai_West_DC": 0,
+      "Bengaluru_DC": 0,
+      "Chennai_South_DC": 1,
+      "Nagpur_Central_DC": 0,
+      "Hyderabad_DC": 0
+    }
+  },
+  "min_co2_extreme": {
+    "scenario": "S4_MinCO2_Extreme",
+    "success": true,
+    "solver": "highs",
+    "total_cost_lakh": 871.19,
+    "ann_cost_crore": 105.99,
+    "mfg_lakh": 710.35,
+    "logistics_only_lakh": 160.84,
+    "primary_fr_lakh": 4.51,
+    "lm_fr_lakh": 1.06,
+    "dc_handle_lakh": 16.06,
+    "dc_fixed_lakh": 101.0,
+    "dc_exp_lakh": 38.2,
+    "shortfall_cost_lakh": 0.0,
+    "co2_tonnes": 8.09,
+    "avg_transit_days": 1.82,
+    "transit_by_prod": {
+      "FMCG_Express": 1.92,
+      "Apparel_Retail": 1.41,
+      "Electronics": 1.94,
+      "Pharma_ColdChain": 2.13
+    },
+    "total_demand_u": 118596.0,
+    "served_u": 118596.0,
+    "shortfall_u": 0.0,
+    "fill_rate_pct": 100.0,
+    "open_dcs": [
+      "Delhi_NCR_DC",
+      "Mumbai_West_DC",
+      "Bengaluru_DC",
+      "Chennai_South_DC",
+      "Nagpur_Central_DC",
+      "Hyderabad_DC"
+    ],
+    "expanded_dcs": [
+      "Delhi_NCR_DC",
+      "Mumbai_West_DC",
+      "Bengaluru_DC",
+      "Chennai_South_DC",
+      "Nagpur_Central_DC",
+      "Hyderabad_DC"
+    ],
+    "n_open": 6,
+    "n_exp": 6,
+    "mode_pct": {
+      "Road_FTL": 85.04,
+      "Rail_Intermodal": 14.96,
+      "Air_Express": 0.0
+    },
+    "plant_util": {
+      "Pune_Plant": 100.0,
+      "Baddi_Plant": 10.9,
+      "Sriperumbudur_Plant": 56.9,
+      "Noida_Plant": 71.6
+    },
+    "dc_util": {
+      "Delhi_NCR_DC": 58.9,
+      "Mumbai_West_DC": 58.5,
+      "Bengaluru_DC": 56.1,
+      "Chennai_South_DC": 51.1,
+      "Nagpur_Central_DC": 0.0,
+      "Hyderabad_DC": 0.0
+    },
+    "y_sol": {
+      "Delhi_NCR_DC": 1,
+      "Mumbai_West_DC": 1,
+      "Bengaluru_DC": 1,
+      "Chennai_South_DC": 1,
+      "Nagpur_Central_DC": 1,
+      "Hyderabad_DC": 1
+    },
+    "z_sol": {
+      "Delhi_NCR_DC": 1,
+      "Mumbai_West_DC": 1,
+      "Bengaluru_DC": 1,
+      "Chennai_South_DC": 1,
+      "Nagpur_Central_DC": 1,
+      "Hyderabad_DC": 1
+    }
+  },
+  "crosscheck": [
+    {
+      "scenario": "S1_CostOptimal_MILP",
+      "metric": "Total Cost (INR Lakhs)",
+      "scipy_highs": 783.78,
+      "ortools_scip": 783.78,
+      "abs_diff": 0.0,
+      "match": "EXACT"
+    },
+    {
+      "scenario": "S1_CostOptimal_MILP",
+      "metric": "CO2 Emissions (Tonnes)",
+      "scipy_highs": 30.86,
+      "ortools_scip": 30.86,
+      "abs_diff": 0.0,
+      "match": "EXACT"
+    },
+    {
+      "scenario": "S2b_OctPeak_ReOpt",
+      "metric": "Total Cost (INR Lakhs)",
+      "scipy_highs": 1185.26,
+      "ortools_scip": 1185.26,
+      "abs_diff": 0.0,
+      "match": "EXACT"
+    },
+    {
+      "scenario": "S2b_OctPeak_ReOpt",
+      "metric": "CO2 Emissions (Tonnes)",
+      "scipy_highs": 49.92,
+      "ortools_scip": 49.92,
+      "abs_diff": 0.0,
+      "match": "EXACT"
+    }
+  ]
+}

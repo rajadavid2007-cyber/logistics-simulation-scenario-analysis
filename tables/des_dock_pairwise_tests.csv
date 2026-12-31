@@ -1,0 +1,4 @@
+comparison,cost_diff_inr_day,wait_diff_min,t_cost,p_cost,t_wait,p_wait
+D1_4Docks_AddBay vs D0_Baseline_3Docks,2368.0,-12.2,7.04,6.28e-12,-29.0,4.23e-109
+D2_3Docks_Priority_Appt vs D0_Baseline_3Docks,-2113.0,-13.62,-5.3,1.79e-07,-23.87,1.39e-84
+D4_Festive_4Docks_FlexAppt vs D3_Festive_3Docks_Unprep,-56687.0,-81.78,-18.84,3.46e-60,-34.67,5.62e-135

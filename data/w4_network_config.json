@@ -1,0 +1,475 @@
+{
+  "coords": {
+    "Pune_Plant": [
+      18.5204,
+      73.8567
+    ],
+    "Baddi_Plant": [
+      30.9578,
+      76.7914
+    ],
+    "Sriperumbudur_Plant": [
+      12.9675,
+      79.9419
+    ],
+    "Noida_Plant": [
+      28.5355,
+      77.391
+    ],
+    "Delhi_NCR_DC": [
+      28.6139,
+      77.209
+    ],
+    "Mumbai_West_DC": [
+      19.076,
+      72.8777
+    ],
+    "Bengaluru_DC": [
+      12.9716,
+      77.5946
+    ],
+    "Chennai_South_DC": [
+      13.0827,
+      80.2707
+    ],
+    "Nagpur_Central_DC": [
+      21.1458,
+      79.0882
+    ],
+    "Hyderabad_DC": [
+      17.385,
+      78.4867
+    ],
+    "Delhi_NCR": [
+      28.6139,
+      77.209
+    ],
+    "Mumbai_West": [
+      19.076,
+      72.8777
+    ],
+    "Bengaluru_Central": [
+      12.9716,
+      77.5946
+    ],
+    "Chennai_South": [
+      13.0827,
+      80.2707
+    ]
+  },
+  "products": {
+    "FMCG_Express": {
+      "wt_kg": 4.2,
+      "vol_idx": 1.15,
+      "cu_inr": 95.0,
+      "co_inr": 18.0,
+      "penalty_inr": 360.0,
+      "sla_days": 5.5,
+      "rail_ok": 1,
+      "air_ok": 0
+    },
+    "Apparel_Retail": {
+      "wt_kg": 1.4,
+      "vol_idx": 0.95,
+      "cu_inr": 280.0,
+      "co_inr": 52.0,
+      "penalty_inr": 920.0,
+      "sla_days": 5.0,
+      "rail_ok": 1,
+      "air_ok": 0
+    },
+    "Electronics": {
+      "wt_kg": 3.5,
+      "vol_idx": 1.25,
+      "cu_inr": 950.0,
+      "co_inr": 140.0,
+      "penalty_inr": 4100.0,
+      "sla_days": 4.5,
+      "rail_ok": 1,
+      "air_ok": 1
+    },
+    "Pharma_ColdChain": {
+      "wt_kg": 1.8,
+      "vol_idx": 0.85,
+      "cu_inr": 520.0,
+      "co_inr": 48.0,
+      "penalty_inr": 1850.0,
+      "sla_days": 2.5,
+      "rail_ok": 0,
+      "air_ok": 1
+    }
+  },
+  "plants": {
+    "Pune_Plant": {
+      "cap_units": 62000,
+      "mfg_ok": {
+        "FMCG_Express": 1,
+        "Apparel_Retail": 1,
+        "Electronics": 1,
+        "Pharma_ColdChain": 1
+      },
+      "unit_cost": {
+        "FMCG_Express": 102.0,
+        "Apparel_Retail": 395.0,
+        "Electronics": 2480.0,
+        "Pharma_ColdChain": 365.0
+      },
+      "role": "West multi-category anchor"
+    },
+    "Baddi_Plant": {
+      "cap_units": 46000,
+      "mfg_ok": {
+        "FMCG_Express": 1,
+        "Apparel_Retail": 1,
+        "Electronics": 0,
+        "Pharma_ColdChain": 1
+      },
+      "unit_cost": {
+        "FMCG_Express": 96.0,
+        "Apparel_Retail": 412.0,
+        "Electronics": 9999.0,
+        "Pharma_ColdChain": 330.0
+      },
+      "role": "North Pharma/FMCG cluster"
+    },
+    "Sriperumbudur_Plant": {
+      "cap_units": 48000,
+      "mfg_ok": {
+        "FMCG_Express": 1,
+        "Apparel_Retail": 1,
+        "Electronics": 1,
+        "Pharma_ColdChain": 0
+      },
+      "unit_cost": {
+        "FMCG_Express": 104.0,
+        "Apparel_Retail": 388.0,
+        "Electronics": 2360.0,
+        "Pharma_ColdChain": 9999.0
+      },
+      "role": "South Electronics/Apparel hub"
+    },
+    "Noida_Plant": {
+      "cap_units": 44000,
+      "mfg_ok": {
+        "FMCG_Express": 1,
+        "Apparel_Retail": 1,
+        "Electronics": 1,
+        "Pharma_ColdChain": 0
+      },
+      "unit_cost": {
+        "FMCG_Express": 99.0,
+        "Apparel_Retail": 405.0,
+        "Electronics": 2430.0,
+        "Pharma_ColdChain": 9999.0
+      },
+      "role": "NCR consumer cluster"
+    }
+  },
+  "dcs": {
+    "Delhi_NCR_DC": {
+      "legacy": 1,
+      "fixed_inr": 1950000,
+      "exp_cost_inr": 720000,
+      "base_cap": 42000,
+      "exp_cap": 20000,
+      "cold_cap": 11000,
+      "handle_inr": 11.5,
+      "cold_handle_inr": 24.0
+    },
+    "Mumbai_West_DC": {
+      "legacy": 1,
+      "fixed_inr": 2250000,
+      "exp_cost_inr": 860000,
+      "base_cap": 40000,
+      "exp_cap": 18000,
+      "cold_cap": 10500,
+      "handle_inr": 12.8,
+      "cold_handle_inr": 26.5
+    },
+    "Bengaluru_DC": {
+      "legacy": 1,
+      "fixed_inr": 1850000,
+      "exp_cost_inr": 680000,
+      "base_cap": 36000,
+      "exp_cap": 18000,
+      "cold_cap": 9500,
+      "handle_inr": 10.8,
+      "cold_handle_inr": 22.5
+    },
+    "Chennai_South_DC": {
+      "legacy": 1,
+      "fixed_inr": 1650000,
+      "exp_cost_inr": 620000,
+      "base_cap": 33000,
+      "exp_cap": 16000,
+      "cold_cap": 8500,
+      "handle_inr": 10.2,
+      "cold_handle_inr": 21.0
+    },
+    "Nagpur_Central_DC": {
+      "legacy": 0,
+      "fixed_inr": 1050000,
+      "exp_cost_inr": 420000,
+      "base_cap": 54000,
+      "exp_cap": 24000,
+      "cold_cap": 12000,
+      "handle_inr": 7.9,
+      "cold_handle_inr": 17.5
+    },
+    "Hyderabad_DC": {
+      "legacy": 0,
+      "fixed_inr": 1350000,
+      "exp_cost_inr": 520000,
+      "base_cap": 46000,
+      "exp_cap": 20000,
+      "cold_cap": 10000,
+      "handle_inr": 9.1,
+      "cold_handle_inr": 19.5
+    }
+  },
+  "modes": {
+    "Road_FTL": {
+      "inr_per_tkm": 5.2,
+      "co2_kg_per_tkm": 0.095,
+      "km_per_day": 520.0,
+      "term_days": 0.55,
+      "min_km": 0.0
+    },
+    "Rail_Intermodal": {
+      "inr_per_tkm": 2.95,
+      "co2_kg_per_tkm": 0.03,
+      "km_per_day": 360.0,
+      "term_days": 1.35,
+      "min_km": 450.0
+    },
+    "Air_Express": {
+      "inr_per_tkm": 32.0,
+      "co2_kg_per_tkm": 0.62,
+      "km_per_day": 2800.0,
+      "term_days": 0.45,
+      "min_km": 350.0
+    }
+  },
+  "markets": [
+    "Delhi_NCR",
+    "Mumbai_West",
+    "Bengaluru_Central",
+    "Chennai_South"
+  ],
+  "pharma_cost_mult": {
+    "Road_FTL": 1.4,
+    "Air_Express": 1.25
+  },
+  "pharma_co2_mult": {
+    "Road_FTL": 1.18,
+    "Air_Express": 1.05
+  },
+  "lm": {
+    "inr_per_tkm": 8.4,
+    "co2_kg_per_tkm": 0.145,
+    "km_per_day": 380.0,
+    "fixed_days": 0.35,
+    "pharma_mult": 1.35
+  },
+  "demands": {
+    "H2_Avg_Actual": {
+      "Bengaluru_Central__Apparel_Retail": 7763.5,
+      "Bengaluru_Central__Electronics": 4669.7,
+      "Bengaluru_Central__FMCG_Express": 11295.5,
+      "Bengaluru_Central__Pharma_ColdChain": 4845.3,
+      "Chennai_South__Apparel_Retail": 6220.6,
+      "Chennai_South__Electronics": 3750.2,
+      "Chennai_South__FMCG_Express": 9574.6,
+      "Chennai_South__Pharma_ColdChain": 4024.9,
+      "Delhi_NCR__Apparel_Retail": 9266.9,
+      "Delhi_NCR__Electronics": 5632.5,
+      "Delhi_NCR__FMCG_Express": 13623.3,
+      "Delhi_NCR__Pharma_ColdChain": 5888.0,
+      "Mumbai_West__Apparel_Retail": 8488.4,
+      "Mumbai_West__Electronics": 4961.6,
+      "Mumbai_West__FMCG_Express": 12909.6,
+      "Mumbai_West__Pharma_ColdChain": 5681.1
+    },
+    "H2_Avg_HistGBR": {
+      "Bengaluru_Central__Apparel_Retail": 7666.4,
+      "Bengaluru_Central__Electronics": 4566.3,
+      "Bengaluru_Central__FMCG_Express": 11435.6,
+      "Bengaluru_Central__Pharma_ColdChain": 4861.3,
+      "Chennai_South__Apparel_Retail": 6285.7,
+      "Chennai_South__Electronics": 3701.3,
+      "Chennai_South__FMCG_Express": 9635.0,
+      "Chennai_South__Pharma_ColdChain": 4077.4,
+      "Delhi_NCR__Apparel_Retail": 9216.8,
+      "Delhi_NCR__Electronics": 5427.0,
+      "Delhi_NCR__FMCG_Express": 13543.3,
+      "Delhi_NCR__Pharma_ColdChain": 6049.8,
+      "Mumbai_West__Apparel_Retail": 8250.9,
+      "Mumbai_West__Electronics": 4740.3,
+      "Mumbai_West__FMCG_Express": 12587.5,
+      "Mumbai_West__Pharma_ColdChain": 5769.4
+    },
+    "H2_Avg_Naive": {
+      "Bengaluru_Central__Apparel_Retail": 7563.9,
+      "Bengaluru_Central__Electronics": 4547.0,
+      "Bengaluru_Central__FMCG_Express": 11267.4,
+      "Bengaluru_Central__Pharma_ColdChain": 4824.1,
+      "Chennai_South__Apparel_Retail": 6074.0,
+      "Chennai_South__Electronics": 3687.9,
+      "Chennai_South__FMCG_Express": 9554.0,
+      "Chennai_South__Pharma_ColdChain": 4019.2,
+      "Delhi_NCR__Apparel_Retail": 9080.7,
+      "Delhi_NCR__Electronics": 5499.9,
+      "Delhi_NCR__FMCG_Express": 13595.4,
+      "Delhi_NCR__Pharma_ColdChain": 5886.5,
+      "Mumbai_West__Apparel_Retail": 8282.3,
+      "Mumbai_West__Electronics": 4846.8,
+      "Mumbai_West__FMCG_Express": 12849.3,
+      "Mumbai_West__Pharma_ColdChain": 5672.0
+    },
+    "H2_Avg_P50": {
+      "Bengaluru_Central__Apparel_Retail": 7505.5,
+      "Bengaluru_Central__Electronics": 4521.4,
+      "Bengaluru_Central__FMCG_Express": 11263.8,
+      "Bengaluru_Central__Pharma_ColdChain": 4814.1,
+      "Chennai_South__Apparel_Retail": 6152.8,
+      "Chennai_South__Electronics": 3691.2,
+      "Chennai_South__FMCG_Express": 9410.0,
+      "Chennai_South__Pharma_ColdChain": 4057.8,
+      "Delhi_NCR__Apparel_Retail": 8774.2,
+      "Delhi_NCR__Electronics": 5255.0,
+      "Delhi_NCR__FMCG_Express": 12857.7,
+      "Delhi_NCR__Pharma_ColdChain": 5862.5,
+      "Mumbai_West__Apparel_Retail": 7947.5,
+      "Mumbai_West__Electronics": 4681.9,
+      "Mumbai_West__FMCG_Express": 12117.4,
+      "Mumbai_West__Pharma_ColdChain": 5646.5
+    },
+    "H2_Avg_Qopt": {
+      "Bengaluru_Central__Apparel_Retail": 8661.3,
+      "Bengaluru_Central__Electronics": 5523.6,
+      "Bengaluru_Central__FMCG_Express": 12228.1,
+      "Bengaluru_Central__Pharma_ColdChain": 5404.9,
+      "Chennai_South__Apparel_Retail": 7129.6,
+      "Chennai_South__Electronics": 4523.4,
+      "Chennai_South__FMCG_Express": 10404.4,
+      "Chennai_South__Pharma_ColdChain": 4523.8,
+      "Delhi_NCR__Apparel_Retail": 10094.6,
+      "Delhi_NCR__Electronics": 6475.0,
+      "Delhi_NCR__FMCG_Express": 14137.7,
+      "Delhi_NCR__Pharma_ColdChain": 6887.9,
+      "Mumbai_West__Apparel_Retail": 9221.6,
+      "Mumbai_West__Electronics": 5619.6,
+      "Mumbai_West__FMCG_Express": 13426.1,
+      "Mumbai_West__Pharma_ColdChain": 6556.4
+    },
+    "Oct2025_Peak_Actual": {
+      "Bengaluru_Central__Apparel_Retail": 10849.0,
+      "Bengaluru_Central__Electronics": 7494.0,
+      "Bengaluru_Central__FMCG_Express": 12944.0,
+      "Bengaluru_Central__Pharma_ColdChain": 5155.0,
+      "Chennai_South__Apparel_Retail": 9298.0,
+      "Chennai_South__Electronics": 5991.0,
+      "Chennai_South__FMCG_Express": 10992.0,
+      "Chennai_South__Pharma_ColdChain": 4154.0,
+      "Delhi_NCR__Apparel_Retail": 13612.0,
+      "Delhi_NCR__Electronics": 10295.0,
+      "Delhi_NCR__FMCG_Express": 16997.0,
+      "Delhi_NCR__Pharma_ColdChain": 6163.0,
+      "Mumbai_West__Apparel_Retail": 12582.0,
+      "Mumbai_West__Electronics": 8395.0,
+      "Mumbai_West__FMCG_Express": 15362.0,
+      "Mumbai_West__Pharma_ColdChain": 5670.0
+    },
+    "Oct2025_Peak_HistGBR": {
+      "Bengaluru_Central__Apparel_Retail": 10931.8,
+      "Bengaluru_Central__Electronics": 7450.6,
+      "Bengaluru_Central__FMCG_Express": 13032.3,
+      "Bengaluru_Central__Pharma_ColdChain": 5290.0,
+      "Chennai_South__Apparel_Retail": 9944.0,
+      "Chennai_South__Electronics": 5932.0,
+      "Chennai_South__FMCG_Express": 11378.7,
+      "Chennai_South__Pharma_ColdChain": 4266.4,
+      "Delhi_NCR__Apparel_Retail": 13665.0,
+      "Delhi_NCR__Electronics": 10043.4,
+      "Delhi_NCR__FMCG_Express": 15793.7,
+      "Delhi_NCR__Pharma_ColdChain": 6571.6,
+      "Mumbai_West__Apparel_Retail": 12891.7,
+      "Mumbai_West__Electronics": 8344.0,
+      "Mumbai_West__FMCG_Express": 14550.1,
+      "Mumbai_West__Pharma_ColdChain": 5967.7
+    },
+    "Oct2025_Peak_Naive": {
+      "Bengaluru_Central__Apparel_Retail": 11395.0,
+      "Bengaluru_Central__Electronics": 8253.0,
+      "Bengaluru_Central__FMCG_Express": 13465.0,
+      "Bengaluru_Central__Pharma_ColdChain": 5172.0,
+      "Chennai_South__Apparel_Retail": 9831.0,
+      "Chennai_South__Electronics": 6535.0,
+      "Chennai_South__FMCG_Express": 11695.0,
+      "Chennai_South__Pharma_ColdChain": 4215.0,
+      "Delhi_NCR__Apparel_Retail": 14564.0,
+      "Delhi_NCR__Electronics": 11179.0,
+      "Delhi_NCR__FMCG_Express": 17818.0,
+      "Delhi_NCR__Pharma_ColdChain": 6363.0,
+      "Mumbai_West__Apparel_Retail": 13721.0,
+      "Mumbai_West__Electronics": 9003.0,
+      "Mumbai_West__FMCG_Express": 15743.0,
+      "Mumbai_West__Pharma_ColdChain": 5895.0
+    },
+    "Oct2025_Peak_Qopt": {
+      "Bengaluru_Central__Apparel_Retail": 12618.1,
+      "Bengaluru_Central__Electronics": 9203.5,
+      "Bengaluru_Central__FMCG_Express": 14214.3,
+      "Bengaluru_Central__Pharma_ColdChain": 6016.5,
+      "Chennai_South__Apparel_Retail": 11305.9,
+      "Chennai_South__Electronics": 7457.3,
+      "Chennai_South__FMCG_Express": 12343.9,
+      "Chennai_South__Pharma_ColdChain": 4703.7,
+      "Delhi_NCR__Apparel_Retail": 14716.8,
+      "Delhi_NCR__Electronics": 12135.1,
+      "Delhi_NCR__FMCG_Express": 16181.7,
+      "Delhi_NCR__Pharma_ColdChain": 7526.3,
+      "Mumbai_West__Apparel_Retail": 14297.3,
+      "Mumbai_West__Electronics": 9758.2,
+      "Mumbai_West__FMCG_Express": 15531.7,
+      "Mumbai_West__Pharma_ColdChain": 6836.0
+    },
+    "Calm_AugSep_Actual": {
+      "Bengaluru_Central__Apparel_Retail": 6359.0,
+      "Bengaluru_Central__Electronics": 3618.0,
+      "Bengaluru_Central__FMCG_Express": 10671.0,
+      "Bengaluru_Central__Pharma_ColdChain": 4897.0,
+      "Chennai_South__Apparel_Retail": 4888.0,
+      "Chennai_South__Electronics": 2991.0,
+      "Chennai_South__FMCG_Express": 8815.0,
+      "Chennai_South__Pharma_ColdChain": 4048.0,
+      "Delhi_NCR__Apparel_Retail": 7112.0,
+      "Delhi_NCR__Electronics": 4105.0,
+      "Delhi_NCR__FMCG_Express": 12366.0,
+      "Delhi_NCR__Pharma_ColdChain": 6184.0,
+      "Mumbai_West__Apparel_Retail": 6131.0,
+      "Mumbai_West__Electronics": 3610.0,
+      "Mumbai_West__FMCG_Express": 12065.0,
+      "Mumbai_West__Pharma_ColdChain": 5942.0
+    },
+    "Diwali_17d_Rate": {
+      "Bengaluru_Central__Apparel_Retail": 14068.2,
+      "Bengaluru_Central__Electronics": 10397.6,
+      "Bengaluru_Central__FMCG_Express": 14798.8,
+      "Bengaluru_Central__Pharma_ColdChain": 5295.9,
+      "Chennai_South__Apparel_Retail": 11445.9,
+      "Chennai_South__Electronics": 8126.5,
+      "Chennai_South__FMCG_Express": 12884.1,
+      "Chennai_South__Pharma_ColdChain": 4334.1,
+      "Delhi_NCR__Apparel_Retail": 18134.1,
+      "Delhi_NCR__Electronics": 14359.4,
+      "Delhi_NCR__FMCG_Express": 20468.8,
+      "Delhi_NCR__Pharma_ColdChain": 6441.2,
+      "Mumbai_West__Apparel_Retail": 16487.6,
+      "Mumbai_West__Electronics": 11486.5,
+      "Mumbai_West__FMCG_Express": 17784.7,
+      "Mumbai_West__Pharma_ColdChain": 5797.1
+    }
+  },
+  "source_w3_sha256": "27237eb01e69d033"
+}
